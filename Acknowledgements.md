@@ -1,6 +1,8 @@
 Thanks to:
 
-Colleen Barr
-Michael Tryby
-Fred Myers
-Ian Endres
+* Colleen Barr
+* Ian Endres
+* Fred Myers
+* Michael Tryby
+
+
